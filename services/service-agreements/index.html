@@ -25,24 +25,145 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "serviceType": "HVAC Service Agreements",
-  "provider": {
-    "@type": "HVACBusiness",
-    "name": "State Mechanical Heating & Air",
-    "telephone": "+17065091126",
-    "address": {"@type":"PostalAddress","addressLocality":"Monroe","addressRegion":"GA","addressCountry":"US"}
-  },
-  "areaServed": [
-    {"@type": "City", "name": "Monroe"},
-    {"@type": "City", "name": "Loganville"},
-    {"@type": "City", "name": "Social Circle"},
-    {"@type": "City", "name": "Good Hope"},
-    {"@type": "City", "name": "Madison"},
-    {"@type": "City", "name": "Covington"},
-    {"@type": "AdministrativeArea", "name": "Walton County, GA"}
-  ],
-  "description": "HVAC maintenance agreements for homes in Walton County, GA. Priority service, annual tune-ups & repair discounts. State Mechanical Heating & Air — call 706-509-1126."
+  "@graph": [
+    {
+      "@type": "HVACBusiness",
+      "@id": "https://statemechanicalga.com/#business",
+      "name": "State Mechanical Heating & Air",
+      "url": "https://statemechanicalga.com/",
+      "telephone": "+17065091126",
+      "description": "State Mechanical Heating & Air is a third-generation HVAC company serving Walton County, Georgia since 1973. Residential and commercial heating repair, cooling repair, installation, and service agreements.",
+      "foundingDate": "1973",
+      "priceRange": "$$",
+      "image": "https://statemechanicalga.com/images/og-share.jpg",
+      "logo": "https://statemechanicalga.com/assets/logo.png",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Monroe",
+        "addressRegion": "GA",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "07:00",
+          "closes": "17:00"
+        }
+      ],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Monroe, GA"
+        },
+        {
+          "@type": "City",
+          "name": "Loganville, GA"
+        },
+        {
+          "@type": "City",
+          "name": "Social Circle, GA"
+        },
+        {
+          "@type": "City",
+          "name": "Good Hope, GA"
+        },
+        {
+          "@type": "City",
+          "name": "Madison, GA"
+        },
+        {
+          "@type": "City",
+          "name": "Covington, GA"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Walton County, GA"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Newton County, GA"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Morgan County, GA"
+        }
+      ],
+      "sameAs": [
+        "https://g.page/r/CcGBYfhdAXSQEBM"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://statemechanicalga.com/services/service-agreements/#service",
+      "serviceType": "HVAC Service Agreements",
+      "provider": {
+        "@id": "https://statemechanicalga.com/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Monroe"
+        },
+        {
+          "@type": "City",
+          "name": "Loganville"
+        },
+        {
+          "@type": "City",
+          "name": "Social Circle"
+        },
+        {
+          "@type": "City",
+          "name": "Good Hope"
+        },
+        {
+          "@type": "City",
+          "name": "Madison"
+        },
+        {
+          "@type": "City",
+          "name": "Covington"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Walton County, GA"
+        }
+      ],
+      "description": "HVAC maintenance agreements for homes in Walton County, GA. Priority service, annual tune-ups & repair discounts. State Mechanical Heating & Air — call 706-509-1126.",
+      "url": "https://statemechanicalga.com/services/service-agreements/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://statemechanicalga.com/services/service-agreements/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://statemechanicalga.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://statemechanicalga.com/services/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "HVAC Service Agreements in Walton County, GA",
+          "item": "https://statemechanicalga.com/services/service-agreements/"
+        }
+      ]
+    }
+  ]
 }
 </script>
 <script type="application/ld+json">

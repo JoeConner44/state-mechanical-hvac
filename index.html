@@ -23,32 +23,86 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.min.css">
+<!-- TODO(joe): add address.streetAddress and postalCode to the HVACBusiness node below if there is a public street address (leave as-is if service-area only). -->
+<!-- TODO(joe): add the Facebook, Yelp and BBB profile URLs to sameAs. The same node is repeated on every page, so update all of them together. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "HVACBusiness",
-  "name": "State Mechanical Heating & Air",
-  "url": "https://statemechanicalga.com",
-  "sameAs": ["https://g.page/r/CcGBYfhdAXSQEBM"],
-  "telephone": "+17065091126",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Monroe",
-    "addressRegion": "GA",
-    "addressCountry": "US"
-  },
-  "areaServed": [
-    {"@type": "City", "name": "Monroe"},
-    {"@type": "City", "name": "Social Circle"},
-    {"@type": "City", "name": "Loganville"},
-    {"@type": "City", "name": "Good Hope"},
-    {"@type": "City", "name": "Madison"},
-    {"@type": "City", "name": "Covington"}
-  ],
-  "description": "State Mechanical Heating & Air is a third-generation HVAC company serving Walton County, Georgia since 1973. Residential and commercial heating repair, cooling repair, installation, and service agreements.",
-  "foundingDate": "1973",
-  "priceRange": "$$",
-  "openingHours": "Mo-Fr 07:00-17:00"
+  "@graph": [
+    {
+      "@type": "HVACBusiness",
+      "@id": "https://statemechanicalga.com/#business",
+      "name": "State Mechanical Heating & Air",
+      "url": "https://statemechanicalga.com/",
+      "telephone": "+17065091126",
+      "description": "State Mechanical Heating & Air is a third-generation HVAC company serving Walton County, Georgia since 1973. Residential and commercial heating repair, cooling repair, installation, and service agreements.",
+      "foundingDate": "1973",
+      "priceRange": "$$",
+      "image": "https://statemechanicalga.com/images/og-share.jpg",
+      "logo": "https://statemechanicalga.com/assets/logo.png",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Monroe",
+        "addressRegion": "GA",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "07:00",
+          "closes": "17:00"
+        }
+      ],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Monroe, GA"
+        },
+        {
+          "@type": "City",
+          "name": "Loganville, GA"
+        },
+        {
+          "@type": "City",
+          "name": "Social Circle, GA"
+        },
+        {
+          "@type": "City",
+          "name": "Good Hope, GA"
+        },
+        {
+          "@type": "City",
+          "name": "Madison, GA"
+        },
+        {
+          "@type": "City",
+          "name": "Covington, GA"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Walton County, GA"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Newton County, GA"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Morgan County, GA"
+        }
+      ],
+      "sameAs": [
+        "https://g.page/r/CcGBYfhdAXSQEBM"
+      ]
+    }
+  ]
 }
 </script>
 <script type="application/ld+json">
