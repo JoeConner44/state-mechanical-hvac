@@ -8,8 +8,9 @@
 <link rel="canonical" href="https://statemechanicalga.com/commercial/">
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.min.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -37,7 +38,7 @@
   <a href="tel:7065091126">706-509-1126</a>
 </div>
 <div id="navbar">
-  <div class="nav-logo"><a href="/"><img src="/assets/logo.png" alt="State Mechanical Heating &amp; Air"></a></div>
+  <div class="nav-logo"><a href="/"><img src="/assets/logo.png" alt="State Mechanical Heating &amp; Air" width="240" height="240"></a></div>
   <nav>
     <a href="/">Home</a>
     <a href="/services/" class="active">Services</a>
@@ -63,7 +64,7 @@
 <!-- HERO -->
 <section class="dark-section" style="background:var(--black);padding:80px 20px 70px;position:relative;overflow:hidden;">
   <div style="position:absolute;inset:0;background:linear-gradient(105deg,rgba(0,0,0,0.92) 50%,rgba(180,20,20,0.15) 100%);z-index:1;"></div>
-  <img src="/images/hero-bg.jpg" alt="Commercial HVAC service" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.25;">
+  <picture><source srcset="/images/hero-bg.webp" type="image/webp"><img src="/images/hero-bg.jpg" alt="Commercial HVAC service" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.25;" width="1920" height="958" fetchpriority="high"></picture>
   <div style="position:relative;z-index:2;max-width:var(--max);margin:0 auto;">
     <h1 style="font-family:var(--font-head);font-size:clamp(2.2rem,5vw,3.8rem);font-weight:700;color:var(--white);line-height:1.08;max-width:700px;margin-bottom:20px;">Commercial HVAC Contractor in <em style="color:var(--red);font-style:normal;">Walton County, GA</em></h1>
     <p style="font-family:var(--font-head);font-size:1rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:20px;">Built for Your Business &mdash; Retail, Office, Restaurant &amp; Industrial</p>
@@ -245,7 +246,7 @@
 <footer>
   <div class="footer-inner">
     <div class="footer-brand">
-      <img src="/assets/logo_dark.png" alt="State Mechanical Heating &amp; Air" style="height:80px;width:auto;display:block;margin-bottom:16px;">
+      <img src="/assets/logo_dark.png" alt="State Mechanical Heating &amp; Air" style="height:80px;width:auto;display:block;margin-bottom:16px;" width="240" height="240" loading="lazy" decoding="async">
       <p>Serving Walton County, Georgia with trusted heating and cooling service since 1973. Residential &amp; Commercial.</p>
       <a href="https://g.page/r/CcGBYfhdAXSQEBM/review" target="_blank" rel="noopener" class="btn btn-red footer-review" style="margin-top:20px;display:inline-flex;align-items:center;gap:8px;">&#9733; Leave Us a Google Review</a>
     </div>
@@ -269,5 +270,5 @@
     <div class="footer-cms">Website by <a href="https://connermarketing.com" target="_blank">Conner Marketing Solutions</a></div>
   </div>
 </footer>
-<script src="/assets/main.js"></script>
+<script src="/assets/main.min.js"></script>
 </body></html>
