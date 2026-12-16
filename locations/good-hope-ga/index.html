@@ -25,28 +25,105 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "HVACBusiness",
-  "name": "State Mechanical Heating & Air",
-  "url": "https://statemechanicalga.com",
-  "sameAs": ["https://g.page/r/CcGBYfhdAXSQEBM"],
-  "telephone": "+17065091126",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Monroe",
-    "addressRegion": "GA",
-    "addressCountry": "US"
-  },
-  "areaServed": {
-    "@type": "City",
-    "name": "Good Hope",
-    "containedInPlace": {
-      "@type": "State",
-      "name": "Georgia"
+  "@graph": [
+    {
+      "@type": "HVACBusiness",
+      "@id": "https://statemechanicalga.com/#business",
+      "name": "State Mechanical Heating & Air",
+      "url": "https://statemechanicalga.com/",
+      "telephone": "+17065091126",
+      "description": "State Mechanical Heating & Air is a third-generation HVAC company serving Walton County, Georgia since 1973. Residential and commercial heating repair, cooling repair, installation, and service agreements.",
+      "foundingDate": "1973",
+      "priceRange": "$$",
+      "image": "https://statemechanicalga.com/images/og-share.jpg",
+      "logo": "https://statemechanicalga.com/assets/logo.png",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Monroe",
+        "addressRegion": "GA",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "07:00",
+          "closes": "17:00"
+        }
+      ],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Monroe, GA"
+        },
+        {
+          "@type": "City",
+          "name": "Loganville, GA"
+        },
+        {
+          "@type": "City",
+          "name": "Social Circle, GA"
+        },
+        {
+          "@type": "City",
+          "name": "Good Hope, GA"
+        },
+        {
+          "@type": "City",
+          "name": "Madison, GA"
+        },
+        {
+          "@type": "City",
+          "name": "Covington, GA"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Walton County, GA"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Newton County, GA"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Morgan County, GA"
+        }
+      ],
+      "sameAs": [
+        "https://g.page/r/CcGBYfhdAXSQEBM"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://statemechanicalga.com/locations/good-hope-ga/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://statemechanicalga.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Service Areas",
+          "item": "https://statemechanicalga.com/locations/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "HVAC Service in Good Hope, GA",
+          "item": "https://statemechanicalga.com/locations/good-hope-ga/"
+        }
+      ]
     }
-  },
-  "description": "State Mechanical Heating & Air provides HVAC repair, installation and maintenance in Good Hope, GA (Walton County). Family-owned since 1973. Call 706-509-1126.",
-  "foundingDate": "1973",
-  "priceRange": "$$"
+  ]
 }
 </script>
 <script type="application/ld+json">

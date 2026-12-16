@@ -25,16 +25,119 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "serviceType": "Commercial Unit Change-Outs",
-  "provider": {
-    "@type": "HVACBusiness",
-    "name": "State Mechanical Heating & Air",
-    "telephone": "+17065091126",
-    "address": {"@type":"PostalAddress","addressLocality":"Monroe","addressRegion":"GA","addressCountry":"US"}
-  },
-  "areaServed": {"@type":"State","name":"Georgia"},
-  "description": "Commercial HVAC unit change-outs and full system replacements in Walton County, GA. State Mechanical Heating & Air handles the complete process. Call 706-509-1126."
+  "@graph": [
+    {
+      "@type": "HVACBusiness",
+      "@id": "https://statemechanicalga.com/#business",
+      "name": "State Mechanical Heating & Air",
+      "url": "https://statemechanicalga.com/",
+      "telephone": "+17065091126",
+      "description": "State Mechanical Heating & Air is a third-generation HVAC company serving Walton County, Georgia since 1973. Residential and commercial heating repair, cooling repair, installation, and service agreements.",
+      "foundingDate": "1973",
+      "priceRange": "$$",
+      "image": "https://statemechanicalga.com/images/og-share.jpg",
+      "logo": "https://statemechanicalga.com/assets/logo.png",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Monroe",
+        "addressRegion": "GA",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "07:00",
+          "closes": "17:00"
+        }
+      ],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Monroe, GA"
+        },
+        {
+          "@type": "City",
+          "name": "Loganville, GA"
+        },
+        {
+          "@type": "City",
+          "name": "Social Circle, GA"
+        },
+        {
+          "@type": "City",
+          "name": "Good Hope, GA"
+        },
+        {
+          "@type": "City",
+          "name": "Madison, GA"
+        },
+        {
+          "@type": "City",
+          "name": "Covington, GA"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Walton County, GA"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Newton County, GA"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Morgan County, GA"
+        }
+      ],
+      "sameAs": [
+        "https://g.page/r/CcGBYfhdAXSQEBM"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://statemechanicalga.com/commercial/unit-changeouts/#service",
+      "serviceType": "Commercial Unit Change-Outs",
+      "provider": {
+        "@id": "https://statemechanicalga.com/#business"
+      },
+      "areaServed": {
+        "@type": "State",
+        "name": "Georgia"
+      },
+      "description": "Commercial HVAC unit change-outs and full system replacements in Walton County, GA. State Mechanical Heating & Air handles the complete process. Call 706-509-1126.",
+      "url": "https://statemechanicalga.com/commercial/unit-changeouts/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://statemechanicalga.com/commercial/unit-changeouts/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://statemechanicalga.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Commercial HVAC",
+          "item": "https://statemechanicalga.com/commercial/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Commercial HVAC Unit Change-Outs in Walton County, GA",
+          "item": "https://statemechanicalga.com/commercial/unit-changeouts/"
+        }
+      ]
+    }
+  ]
 }
 </script>
 </head>
