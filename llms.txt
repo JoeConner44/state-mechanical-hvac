@@ -15,7 +15,7 @@ State Mechanical Heating & Air is a third-generation HVAC contractor and an auth
 
 ## Main pages
 
-- [Services](https://statemechanicalga.com/services/): AC repair, heating repair, installation, mini-splits, tune-ups, service agreements
+- [Services](https://statemechanicalga.com/services/): AC repair, heating repair, installation, mini-splits, thermostat replacement, tune-ups, service agreements
 - [Commercial HVAC](https://statemechanicalga.com/commercial/): rooftop units, commercial mini-splits, remodels and retrofits, unit change-outs
 - [Service areas](https://statemechanicalga.com/locations/): one page per city served
 - [HVAC 101](https://statemechanicalga.com/hvac101/): homeowner guides for Georgia
